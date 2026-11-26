@@ -44,7 +44,7 @@ for `DATA_DIR/<name>.bin` with the names below and skips missing files.
 | Name | Domain | Points | Size |
 |---|---|---|---|
 | `usgs2` | LiDAR | 734,077,453 | 8.81 GB |
-| `hacc` | Cosmology | 1,073,726,487 | 12.88 GB |
+| [HACC](https://sdrbench.github.io/datasets.html) | Cosmology | 1,073,726,487 | 12.88 GB |
 | `warpx` | Plasma simulation | 240,934,232 | 2.89 GB |
 | `usgs` | LiDAR | 15,291,339 | 183.5 MB |
 | `vesicles` | Biological imaging | 1,748,952 | 21.0 MB |
