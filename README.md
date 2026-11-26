@@ -44,13 +44,13 @@ for `DATA_DIR/<name>.bin` with the names below and skips missing files.
 | Name | Domain | Points | Size |
 |---|---|---|---|
 | `usgs2` | LiDAR | 734,077,453 | 8.81 GB |
-| [HACC](https://sdrbench.github.io/datasets.html) | Cosmology | 1,073,726,487 | 12.88 GB |
+| [HACC](https://sdrbench.github.io/datasets.html)<sup>*</sup> | Cosmology | 1,073,726,487 | 12.88 GB |
 | `warpx` | Plasma simulation | 240,934,232 | 2.89 GB |
 | `usgs` | LiDAR | 15,291,339 | 183.5 MB |
 | `vesicles` | Biological imaging | 1,748,952 | 21.0 MB |
 | `lammps` | Molecular dynamics | 67,108,864 | 805.3 MB |
 
-<!-- TODO: dataset download / preparation instructions -->
+**\* HACC dataset version.** SDRBench updated its HACC dataset after we downloaded the version used in our experiments. The currently available dataset is therefore not identical to the one used in the paper. We expect it to remain representative for evaluating XnYGZip, although the exact compression ratios, PSNR, and throughput may differ from our reported results. The point count and size above refer to the version used in the paper.
 
 ## Running
 
